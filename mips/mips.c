@@ -129,7 +129,7 @@ main ()
 	}
       reg[29] = 0x7fffeffc;
 
-      for (i = 0; i < 64; i++)
+      for (i = 0; i < 8; i++)
 	{
 	  dmem[i] = A[i];
 	}
